@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "4f0205247d043c3d9dcbbddf",
+  "owner": "wbafwstcc",
+  "repo": "page-930952b9917d6d2a8582b890",
+  "title": "Shadowsocks",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "930952b9917d6d2a8582b890",
+      "a": "Shadowsocks",
+      "b": "Clash Mi客户端快速下载",
+      "entity": "Shadowsocks",
+      "brand": "Shadowsocks",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2cf6f1098d4385683c95eee8592e4e7f51671539c0591f6b33b2d5abd92014c5",
+      "content": {
+        "primary_entity": "Shadowsocks",
+        "keyword1": "Shadowsocks",
+        "keyword2": "Clash Mi客户端快速下载",
+        "content": {
+          "AI_DESCRIPTION": "，三档套餐覆盖单人轻量到团队大流量场景，可依据设备数量与月流量需求选择。基础版每月100GB、3台设备，适合手机与平板组合；旗舰版每月300GB、5台设备，加入IPLC专线适应游戏与高清流媒体；团队版每月1000GB、20台设备，提供高带宽节点与定制路由。客户端按设备选择，订阅配置参考对应文档即可。",
+          "AI_HERO_SUBTITLE": "按设备与流量选对订阅",
+          "AI_HERO_INTRO": "Shadowsocks 提供多档海外加速订阅，流量、设备数和线路按需组合。先确认常用设备数量与月流量，再挑选对应套餐，随后完成客户端下载与订阅导入，即可开始使用。",
+          "AI_VISUAL_TITLE": "选套餐看设备与流量",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "流量从100GB到1000GB可选",
+          "AI_HIGHLIGHT_3": "设备数最高支持20台同时在线",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量使用与付费周期三个角度判断自己适合哪档套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TEXT_1": "基础版3台、旗舰版5台、团队版20台，家庭或个人按常用设备数匹配即可。",
+          "AI_FEATURE_TITLE_2": "按流量需求选",
+          "AI_FEATURE_TEXT_2": "每月100GB适合轻度浏览，300GB适合流媒体与游戏，1000GB适合多人大流量。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版150元、旗舰版350元、团队版850元，长期使用更省。",
+          "AI_CLIENTS_TITLE": "客户端选择与配置",
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，再参考该客户端的订阅导入说明完成配置；不同平台客户端版本存在差异。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "结合设备数量与月流量对比三档套餐，旗舰版在流媒体与游戏线路有额外优化。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从确认需求到配置订阅，按顺序完成即可。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备与系统版本，查看对应客户端的适配说明与下载方式。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中依照文档导入订阅地址，完成节点选择与连接设置。",
+          "AI_CLOSING_TITLE": "选好套餐再配置订阅",
+          "AI_CLOSING_TEXT": "根据设备与流量选定套餐，随后完成客户端订阅导入，即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版月付 ¥15 含 100GB 流量、3 台设备，适合手机加电脑的轻度使用；年付 ¥150。旗舰版月付 ¥35 含 300GB、5 台设备与 IPLC 专线；团队版月付 ¥85 含 1000GB、20 台设备。",
+          "AI_FAQ_ANSWER_2": "在订阅管理页面复制订阅链接，打开客户端选择从 URL 导入，粘贴后更新节点即可。Clash 系客户端支持一键导入，Shadowrocket 与 Stash 同样识别订阅地址。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。多设备同时在线会共享套餐月流量，超出限制时可在套餐页面升级。",
+          "AI_FAQ_ANSWER_4": "月付适合短期或测试使用，年付相当于两个月价格，基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850。长期使用建议选年付，流量需求变化时可再调整。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线节点，针对游戏和视频场景做了延迟优化；基础版为普通线路节点池；团队版含 VIP 高带宽节点与定制路由支持。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量怎么选？",
+          "AI_FAQ_QUESTION_2": "Shadowsocks 订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_3": "同时在线设备超出限制会怎样？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "旗舰版与基础版线路有什么区别？",
+          "AI_FAQ_TITLE": "套餐与订阅常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "c3690c27dcadb8ca0ee8802836d136b854a9febeaf9a9c38d1a1948bedfeeb93",
+    "sitemap.xml": "e85510d8a590320c84201d0aa4acdb6b7e7d7ba6e46b655e0f23e220c04f85ce",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "25ed5b3fcc87bde54cbdc286b9f1c0f85b9511a02d6f713bd9e9057533247ea5"
+}
